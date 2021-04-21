@@ -1,5 +1,22 @@
-## The information below is sourced from https://guides.github.com/.
+# What is this Certification Repository?
+The Certification Repository on GitHub will provide a collaborative space where states can learn, share, and contribute information about the MES Certification process and its related artifacts. 
 # What is GitHub?
+* How to use GitHub
+* User accounts
+# Navigating GitHub
+* How do I find information?
+* How do I comment?
+* How do I add new content?
+# How We Are Using GitHub?
+* Latest and greatest
+# How You Can Use GitHub?
+## CMS
+## States
+## Vendors
+
+## The information below is sourced from https://guides.github.com/.
+
+
 GitHub is a code hosting platform for version control and collaboration. It lets you and others work together on projects from anywhere.
 
 This tutorial teaches you GitHub essentials like repositories, branches, commits, and Pull Requests. You’ll create your own Hello World repository and learn GitHub’s Pull Request workflow, a popular way to create and review code.
