@@ -12,11 +12,12 @@ GitHub is a hosting platform for version control and collaboration. It lets you 
 
 # How Do You Get Started?
 [placeholder for description about who we think may use this repository and why they care]
-## CMS
-## States
-## Vendors
 * How do I find information?
 * How do I comment?
 * How do I suggest changes?
 * How do I add new content?
+## CMS Users
+## State Users
+## Vendor Users
+
 
