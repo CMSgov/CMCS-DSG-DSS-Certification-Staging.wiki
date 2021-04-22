@@ -1,8 +1,8 @@
-# What is this Certification Repository?
-The Certification Repository on GitHub will provide a collaborative space where states can learn, share, and contribute information about the MES Certification process and its related artifacts. We created this repository for CMS, states, and vendors to:
+# What is this CMS Certification Repository?
+The CMS Certification Repository on GitHub will provide a collaborative space where states can learn, share, and contribute information about the MES Certification process and its related artifacts. We created this repository for CMS, states, and vendors to:
 * Access the latest-and-greatest information about CMS-Required outcomes and recommended metrics
-* Create and contribute to the community of state-specific outcomes
-* Access examples of well-defined outcomes and metrics. 
+* Create and contribute to the community of state-specific outcomes and metrics
+* Access examples of well-defined outcomes and metrics
 
 This repository will also host rules of behavior governing how the information should be used and interaction norms.
 [Placeholder for governance plan to define how and when information is updated and who is responsible for making changes]
