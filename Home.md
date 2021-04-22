@@ -10,13 +10,13 @@ This repository will also host rules of behavior governing how the information s
 # What is GitHub?
 GitHub is a hosting platform for version control and collaboration. It lets you and others work together on projects from anywhere. No coding necessary, all you need is a [GitHub.com](https://github.com/) account and Internet access. You don’t need to know how to code, use the command line, or install Git (the version control software GitHub is built on).
 
-# How You Can Use GitHub?
+# How Do You Get Started?
 [placeholder for description about who we think may use this repository and why they care]
 ## CMS
 ## States
 ## Vendors
-# How do I get started? 
 * How do I find information?
 * How do I comment?
+* How do I suggest changes?
 * How do I add new content?
 
