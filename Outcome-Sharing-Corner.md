@@ -2,7 +2,7 @@
 
 This page is designed to collect the key elements that comprise an outcome.
 
-# What makes a good Outcome Statement?
+# What Makes a Good Outcome Statement?
 text goes here
 
 # Sharing an Outcome
