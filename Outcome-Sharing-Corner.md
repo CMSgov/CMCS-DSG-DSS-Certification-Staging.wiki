@@ -1,4 +1,4 @@
-# What is the Outcome Development Corner?
+# What is the Outcome Sharing Corner?
 
 This page is designed to assist in the sharing of outcomes by collecting relevant data for the repository.
 
