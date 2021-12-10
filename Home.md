@@ -46,7 +46,18 @@ As the CMS Product Owner prioritizes updates to outcomes statement or support co
 * The editor/writer will create a new branch and PR for the work 
 * Once ready for review, the editor/writer will submit the PR for review
 * A CMS Owner will review the PR + add any feedback as needed
-* Once ready for publishing, a CMS Owner will merge the changes to the main branch
+* Once ready for publishing, a CMS Owner will merge the changes to the staging (for preview) and main (for production) branches
+
+### Editing the Outcomes tables and CSVs
+The [source data files](https://github.com/CMSgov/CMCS-DSG-DSS-Certification-Staging/tree/staging/_data) in the `/_data` folder generate both the in-page outcome tables as well as the downloadable CSVs for each page. Filenames here are case-specific and whitespace-sensitive, so make sure to update all references to that table if you rename a file.
+
+For example, 
+
+`{% assign cms = "MES Outcomes - CMS-Required Claims Processing" %}` 
+
+matches the file at 
+
+`/_data/MES Outcomes - CMS-Required Claims Processing.csv` 
 
 ## Adding entirely new pages or features 
 Ideas for new pages or features will be brought to the Product Owner and tracked in the Github backlog. The Product Owner will compare to the Certification Repo project brief to determine what is in scope for the current increment and responsible for prioritizing change for future increments.  
@@ -71,11 +82,14 @@ CMS Owners include: 
 * Eugene Gabriyelov (Backup)
 * Kia Banton (Backup)
 
-The "main" branch is the master branch to be displayed on GitHub Pages. 
+The "main" branch is the master branch to be displayed on GitHub Pages for production content. 
+The "staging" branch is used for staging (work-in-progress) content. 
 * Any Github user can create and commit to a new branch
-* CMS owners are the only users allowed to merge into "main".
-* PRs merging into "main" will require at least one reviewer other before merging.
+* CMS owners are the only users allowed to merge into "staging" or "main".
+* PRs merging into "staging" or "main" will require at least one reviewer other before merging.
 * Each merging PR should also include a content edit to the "Recent Updates" section of the homepage. These edits should include a list of the titles and hyperlinks of PRs being merged. 
+
+Please see the "Contributing" section of the project readme for more information: https://github.com/CMSgov/CMCS-DSG-DSS-Certification-Staging#contributing
 
 ## Announcing changes
 Github allows us to work in the open, but it is important to manage noise for our users to make sure they are able to tell the things they need to pay attention to vs. changes that may have little impact for them. We will use two features on the repo to keep users up to date: 
