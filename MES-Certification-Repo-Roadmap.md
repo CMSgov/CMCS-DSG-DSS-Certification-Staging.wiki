@@ -12,7 +12,8 @@ While we continue to work on the items in the roadmap using the Near, Far, and R
 4. ~~CSV linked tables/data (integrating back-end outcomes/metrics with front end UI)~~ Done! ✅
 5. Review and Revise the CMS-Required outcomes and metrics wording to ensure they are aligned to "Outcomes Best Practices" in regards to what makes a "good outcome"
 6. Including URL link to the relevant eCFR citation for each outcome
-7. Determine cadence for communicating important changes
+7. Implement eAPD's auto-changelog and release notes
+8. Determine cadence for communicating important changes
 
 ## Far
 
