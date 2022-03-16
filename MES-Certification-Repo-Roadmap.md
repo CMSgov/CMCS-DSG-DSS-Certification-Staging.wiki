@@ -10,13 +10,22 @@ While we continue to work on the items in the roadmap using the Near, Far, and R
 2. ~~Get a staging site up and working~~ Done! ✅ 
 3. ~~Expand google analytics (depending on LOE)~~ Done! ✅
 4. ~~CSV linked tables/data (integrating back-end outcomes/metrics with front end UI)~~ Done! ✅
-5. Review and Revise the CMS-Required outcomes and metrics wording to ensure they are aligned to "Outcomes Best Practices" in regards to what makes a "good outcome"
-6. Including URL link to the relevant eCFR citation for each outcome
-7. Implement eAPD's auto-changelog and release notes
-8. Determine cadence for communicating important changes
+6. Fix the CSV download error "=" bug
+7. Get the required artifacts listing populated on the "cert page"
+8. Upload the PI outcomes/metrics and CSV
+9. Get the latest intake form uploaded to the repo (probably on the "Homepage" and/or cert page)
+10. Create a new "accordion" for "Certification Process Overview"
+11. Create a "CEFs" page
+12. Complete a COVID Unwinding crosswalk with related Outcomes
+13. Determine cadence for communicating important changes
 
 ## Far
 
+1. Review and Revise the CMS-Required outcomes and metrics wording to ensure they are aligned to "Outcomes Best Practices" in regards to what makes a "good outcome"
+6. Including URL link to the relevant eCFR citation for each outcome
+7. Implement eAPD's auto-changelog and release notes
+9. Provide "templates" and "good examples" for the required artifacts
+10. Build one master CSV which contains all CSV data for all business areas.
 1. Create a discussion space/sandbox for all users to brainstorm or explore ideas around outcomes and metrics
 2. Create a process to allow non-CMS staff to submit content to the repo via issues/PRs
 3. Map currently active state projects to the repo's business areas
