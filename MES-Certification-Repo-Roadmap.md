@@ -10,10 +10,10 @@ While we continue to work on the items in the roadmap using the Near, Far, and R
 2. ~~Get a staging site up and working~~ Done! ✅ 
 3. ~~Expand google analytics (depending on LOE)~~ Done! ✅
 4. ~~CSV linked tables/data (integrating back-end outcomes/metrics with front end UI)~~ Done! ✅
-6. Fix the CSV download error "=" bug
-7. Get the required artifacts listing populated on the "cert page"
+6. ~~Fix the CSV download error "=" bug~~ Done! ✅
+7. ~~Get the required artifacts listing populated on the "cert page"~~ Done! ✅
 8. Upload the PI outcomes/metrics and CSV
-9. Get the latest intake form & Monthly Reporting Template uploaded to the repo
+9. ~~Get the latest intake form & Monthly Reporting Template uploaded to the repo~~ Done! ✅
 9. Improve site navigation focusing on left navbar and strange placement of "roadmap" link
 10. Create a new "accordion" with subsections based on the Kick-Off Deck (for pilot activities only)
 11. Create a "CEFs" page
@@ -23,7 +23,7 @@ While we continue to work on the items in the roadmap using the Near, Far, and R
 ## Far
 
 1. Review and Revise the CMS-Required outcomes and metrics wording to ensure they are aligned to "Outcomes Best Practices" in regards to what makes a "good outcome"
-6. Metric Reporting Template and guidance
+6. ~~Metric Reporting Template and guidance~~ Done! ✅
 7. Including URL link to the relevant eCFR citation for each outcome
 7. Implement eAPD's auto-changelog and release notes
 1. Enable email or push notifications for changes
