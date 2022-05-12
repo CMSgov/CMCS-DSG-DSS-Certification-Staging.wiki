@@ -17,7 +17,7 @@ While we continue to work on the items in the roadmap using the Near, Far, and R
 9. Improve site navigation focusing on left navbar and strange placement of "roadmap" link
 10. Create a new "accordion" with subsections based on the Kick-Off Deck (for pilot activities only)
 11. Create a "CEFs" page
-13. Determine cadence for communicating important changes
+13. ~~Determine cadence for communicating important changes~~ Done! ✅
 1. Get more state-specific outcomes populated on the repo
 
 ## Far
@@ -26,7 +26,7 @@ While we continue to work on the items in the roadmap using the Near, Far, and R
 6. ~~Metric Reporting Template and guidance~~ Done! ✅
 7. Including URL link to the relevant eCFR citation for each outcome
 7. Implement eAPD's auto-changelog and release notes
-1. Enable email or push notifications for changes
+1. ~~Enable email or push notifications for changes~~ Done! ✅
 10. Build one master CSV which contains all CSV data for all business areas.
 1. Create a discussion space/sandbox for all users to brainstorm or explore ideas around outcomes and metrics
 2. Create a process to allow non-CMS staff to submit content to the repo via issues/PRs
