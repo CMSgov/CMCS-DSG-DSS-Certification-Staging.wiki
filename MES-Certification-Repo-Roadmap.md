@@ -15,8 +15,8 @@ While we continue to work on the items in the roadmap using the Near, Far, and R
 9. ~~Get the latest intake form & Monthly Reporting Template uploaded to the repo~~ Done! ✅
 9. ~~Improve site navigation focusing on left navbar and strange placement of "roadmap" link~~ Done! ✅
 13. ~~Determine cadence for communicating important changes~~ Done! ✅
-8. Upload the PI outcomes/metrics and CSV
-11. Create a "CEFs" page
+8. ~~Upload the PI outcomes/metrics and CSV~~ Done! ✅
+11. ~~Create a "CEFs" page~~ Done! ✅
 10. Create a new "accordion" with subsections based on the Kick-Off Deck (for pilot activities only)
 1. Get more state-specific outcomes populated on the repo
 
