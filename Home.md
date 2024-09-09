@@ -9,15 +9,7 @@ We anticipate the following activities as part of maintaining the site: 
 * Announcing changes 
 
 ## Receiving external questions, suggestions, and outcome examples 
-All inquires should come in through either the MESCertificationRepo@cms.hhs.gov mailbox or issue submissions via Github. Github issue submissions will be flagged for the triage-ers though email notifications. 
-
-When inquiries come into the mailbox, they will be automatically forwarded to and triaged by: 
-* Nick Aretakis 
-* Jamie Miller
-
-Auto-response from the mailbox: 
-"Thank you for reaching out. Your message has been received and our team will follow up with you shortly."
-* An internal goal of responding within the week
+All inquires should come in through either the MES@cms.hhs.gov mailbox or issue submissions via Github. Github issue submissions will be flagged for the triage-ers though email notifications. 
 
 If the triager can answer the inquiry themselves they are empowered to do so. The rest of the triage team will know that an inquiry has been answered by making sure the other triage-er is copied on the email. 
 
